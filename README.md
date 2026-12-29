@@ -1,16 +1,13 @@
-## Hi there 👋
+# Zoraiz Awan
 
-<!--
-**zoraiz-awan/zoraiz-awan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cloud & Software Engineer. I deploy and operate cloud platforms and build secure, elegant software.
 
-Here are some ideas to get you started:
+Financial markets are the other obsession: studying them, building systematic trading strategies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Away from the keyboard: endurance training, altitude, and adrenaline.
+
+I thrive in technical, client-centric environments.
+
+**Heading toward roles where technology meets business.**
+
+Currently: learning AI, building with agents daily.
