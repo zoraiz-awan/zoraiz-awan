@@ -8,6 +8,6 @@ Away from the keyboard: endurance training, altitude, and adrenaline.
 
 I thrive in technical, client-centric environments.
 
-**Heading toward roles where technology meets business.**
+**Working toward roles where technology meets business.**
 
 Currently: learning AI, building with agents daily.
